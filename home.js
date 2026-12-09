@@ -121,4 +121,29 @@
       item.addEventListener('mouseleave', () => cursorRing.classList.remove('cursor-hover'));
     });
   }
+    // ===== CUSTOM CURSOR =====
+  const cursorRing = document.querySelector('.cursor-ring');
+  const cursorDot = document.querySelector('.cursor-dot');
+
+  if (cursorRing && cursorDot && window.matchMedia('(pointer: fine)').matches) {
+    document.documentElement.classList.add('has-custom-cursor');
+
+    document.addEventListener('mousemove', (e) => {
+      cursorRing.style.left = `${e.clientX}px`;
+      cursorRing.style.top = `${e.clientY}px`;
+
+      cursorDot.style.left = `${e.clientX}px`;
+      cursorDot.style.top = `${e.clientY}px`;
+    });
+
+    document.querySelectorAll('a, button, [role="button"]').forEach((element) => {
+      element.addEventListener('mouseenter', () => {
+        cursorRing.classList.add('is-hover');
+      });
+
+      element.addEventListener('mouseleave', () => {
+        cursorRing.classList.remove('is-hover');
+      });
+    });
+  }
 })();
