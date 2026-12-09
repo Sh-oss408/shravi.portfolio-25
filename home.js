@@ -92,5 +92,33 @@
     document.getElementById('slide-prev')?.addEventListener('click', () => showSlide(active - 1));
     showSlide(0);
   }
+  // Custom cursor
+  const cursorRing = document.querySelector('.cursor-ring');
+  const cursorDot = document.querySelector('.cursor-dot');
 
+  if (cursorRing && cursorDot && window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', (e) => {
+      cursorRing.style.opacity = '1';
+      cursorDot.style.opacity = '1';
+
+      cursorRing.style.left = `${e.clientX}px`;
+      cursorRing.style.top = `${e.clientY}px`;
+
+      cursorDot.style.left = `${e.clientX}px`;
+      cursorDot.style.top = `${e.clientY}px`;
+    });
+
+    document.addEventListener('mousedown', () => {
+      cursorRing.classList.add('cursor-click');
+    });
+
+    document.addEventListener('mouseup', () => {
+      cursorRing.classList.remove('cursor-click');
+    });
+
+    document.querySelectorAll('a, button, [role="button"]').forEach((item) => {
+      item.addEventListener('mouseenter', () => cursorRing.classList.add('cursor-hover'));
+      item.addEventListener('mouseleave', () => cursorRing.classList.remove('cursor-hover'));
+    });
+  }
 })();
