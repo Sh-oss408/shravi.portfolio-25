@@ -1,146 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-  <title>Projects | Shravi Shukla</title>
-
-  <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-navy text-white">
-
-<header>
-
-  <nav class="container mx-auto flex justify-between items-center py-5 px-6">
-
-    <div class="flex space-x-6">
-      <a href="index.html" class="nav-link">01. Home</a>
-      <a href="projects.html" class="nav-link text-green-400">02. Projects</a>
-      <a href="contact.html" class="nav-link">03. Contact</a>
-    </div>
-
-    <a href="shr_resume2025.pdf"
-      target="_blank"
-      class="resume-btn">
-      Resume
-    </a>
-
-  </nav>
-
-</header>
-
-<main class="container mx-auto px-6 py-20">
-
-  <h1 class="page-title">
-    Featured Projects
-  </h1>
-
-  <div class="projects-grid">
-
-  <!-- PROJECT 1 -->
-  <div class="project-card">
-
-    <video controls class="project-video">
-      <source src="LLM demo.mp4" type="video/mp4">
-    </video>
-
-    <h2>
-      AllergenAI – Intelligent Recipe Alternative Assistant
-    </h2>
-
-    <p>
-      Built an AI-assisted recipe recommendation system using LLM concepts to identify allergen-sensitive ingredients and generate context-aware ingredient alternatives for safer and more personalized food choices.
-    </p>
-
-    <div class="tech-stack">
-      <span>Python</span>
-      <span>LLM Concepts</span>
-      <span>Prompt Engineering</span>
-      <span>NLP</span>
-    </div>
-
-  </div>
-
-  <!-- PROJECT 2 -->
-  <div class="project-card">
-
-    <a href="My dashboard.jpeg" target="_blank">
-  <img src="My dashboard.jpeg"
-    alt="Crime Dashboard"
-    class="project-image">
-</a>
-
-    <h2>
-      Enormity Scan – Crime Analytics Dashboard
-    </h2>
-
-    <p>
-      Developed an interactive Power BI dashboard to visualize crime severity, regional patterns, and safety indicators using EDA and DAX-driven metrics for analytical storytelling.
-    </p>
-
-    <div class="tech-stack">
-      <span>Power BI</span>
-      <span>DAX</span>
-      <span>EDA</span>
-      <span>Data Visualization</span>
-    </div>
-
-  </div>
-
-  <!-- PROJECT 3 -->
-  <div class="project-card">
-
-    <video controls class="project-video">
-      <source src="project-demo.mp4" type="video/mp4">
-    </video>
-
-    <h2>
-      Hydroelectric Power Plant Model
-    </h2>
-
-    <p>
-      Designed and built a functional hydroelectric power plant prototype during first semester to demonstrate sustainable energy generation concepts through practical engineering implementation.
-    </p>
-
-    <div class="tech-stack">
-      <span>Engineering</span>
-      <span>Sustainability</span>
-      <span>Energy Systems</span>
-    </div>
-
-  </div>
-
-  <!-- PROJECT 4 -->
-  <div class="project-card">
-
-    <h2>
-      AI-Based Psychological Reflection Journal
-    </h2>
-
-    <p>
-      Conceptualized a psychology-focused journaling system integrating AI-driven reflection, personality interpretation, and self-perception analysis concepts.
-    </p>
-
-    <div class="tech-stack">
-      <span>AI Concepts</span>
-      <span>Psychology</span>
-      <span>Design Thinking</span>
-    </div>
-
-  </div>
-
-</div>
-
-
-</main>
-
-<footer class="footer">
-  © 2025 Shravi Shukla
-</footer>
-
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171418"><title>Selected work — Shravi Shukla</title><link rel="stylesheet" href="home.css"><script src="home.js" defer></script></head>
+<body>
+<audio id="siteAudio" src="background-music.mp3" loop preload="none"></audio><button class="sound-control" id="soundToggle" aria-label="Turn sound on"><span class="sound-disc"></span><span class="sound-label">sound off</span></button>
+<aside class="ipod" aria-label="Quick navigation"><div class="ipod-screen">03 · work</div><div class="ipod-wheel"><button class="prev" data-ipod="prev" aria-label="Previous section">‹</button><button class="next" data-ipod="next" aria-label="Next section">›</button><button class="select" data-ipod="menu" aria-label="Go to home"></button><button class="play" data-ipod="play" aria-label="Toggle sound">Ⅱ</button></div></aside>
+<header class="site-header"><a class="wordmark" href="index.html">s<span>.</span></a><nav class="main-nav"><a href="index.html">Home <span>01</span></a><a href="index.html#about">About <span>02</span></a><a class="active" href="projects.html">Work <span>03</span></a><a href="contact.html">Say hi <span>04</span></a></nav><a class="header-cta" href="shr_resume2025.pdf" target="_blank">resume ↗</a></header>
+<main>
+<section class="page-hero section-wrap"><span class="section-index">A COLLECTION OF THINGS I'VE TRIED</span><h1>work in<br><em>progress.</em></h1><p>Projects, prototypes and experiments from my journey through AI, data, software and engineering. I believe in showing the process, not pretending everything is finished.</p></section>
+<section class="project-list section-wrap" id="work">
+<article class="project-row" id="dota"><div><span class="project-meta">01 / MACHINE LEARNING</span><h2>Dota 2 Match Prediction</h2><p>A machine-learning project using match and hero-selection data to explore match outcomes. The workflow includes model training and comparison, experiment tracking with MLflow, and a prediction API built with FastAPI alongside a Django interface.</p><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">MLflow</span><span class="tag">FastAPI</span><span class="tag">Django</span></div><div class="project-media" style="background:radial-gradient(circle,#c9c0e4,#e7e1ee)"><div class="media-placeholder">DOTA 2<br><small>match prediction · Radiant / Dire</small></div></div></article>
+<article class="project-row" id="allergenai"><div><span class="project-meta">02 / AI & NLP CONCEPT</span><h2>AllergenAI — Recipe Alternatives</h2><p>An AI-assisted recipe recommendation concept that identifies allergen-sensitive ingredients and suggests context-aware alternatives for more personalized food choices.</p><span class="tag">Python</span><span class="tag">LLM concepts</span><span class="tag">Prompt engineering</span><span class="tag">NLP</span></div><div class="project-media"><video controls preload="metadata"><source src="LLM%20demo.mp4" type="video/mp4">Your browser does not support video.</video></div></article>
+<article class="project-row" id="analytics"><div><span class="project-meta">03 / DATA ANALYTICS</span><h2>Enormity Scan — Crime Analytics</h2><p>A Power BI dashboard designed to explore crime severity, regional patterns and safety indicators using exploratory data analysis and DAX-driven metrics.</p><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">EDA</span><span class="tag">Data visualization</span></div><div class="project-media"><a href="My%20dashboard.jpeg" target="_blank" rel="noopener"><img src="My%20dashboard.jpeg" alt="Enormity Scan crime analytics dashboard"></a></div></article>
+<article class="project-row" id="engineering"><div><span class="project-meta">04 / ENGINEERING PROTOTYPE</span><h2>Hydroelectric Power Plant</h2><p>A working hydroelectric power plant model made during a college workshop to demonstrate the basic idea of sustainable energy generation through a physical prototype.</p><span class="tag">Engineering</span><span class="tag">Prototyping</span><span class="tag">Sustainability</span></div><div class="project-media"><video controls preload="metadata"><source src="project-demo.mp4" type="video/mp4">Your browser does not support video.</video></div></article>
+<article class="project-row" id="journal"><div><span class="project-meta">05 / CONCEPT & DESIGN</span><h2>Interactive Psychological Journal</h2><p>A digital journaling concept with user-filled templates and a guided psychological bot. The concept explored OCEAN traits, TAT analysis and self-reflection insights.</p><span class="tag">AI concepts</span><span class="tag">Psychology</span><span class="tag">Design thinking</span></div><div class="project-media"><div class="media-placeholder">a space to reflect<br><small>interactive journal concept</small></div></div></article>
+<article class="project-row" id="other"><div><span class="project-meta">06 / OTHER EXPLORATIONS</span><h2>More things I've explored</h2><p>SmorphiBlocky Bot Navigation — programming a bot to change shape and navigate using logic, loops and mathematical operations. Nature-Inspired Water Purification System — a digital prototype exploring an alternative approach to water purification.</p><span class="tag">C / C++</span><span class="tag">Logic</span><span class="tag">Digital prototyping</span></div><div class="project-media"><div class="media-placeholder">ideas become<br><em>experiments.</em></div></div></article>
+</section>
+<section class="contact-band section-wrap"><div><span class="section-index">NEXT UP</span><h2>let's make<br><em>something.</em></h2></div><div class="contact-side"><p>Have a question about a project or want to collaborate?</p><a href="contact.html">SAY HELLO ↗</a></div></section>
+</main><footer class="site-footer"><a class="wordmark" href="index.html">s<span>.</span></a><span>MADE WITH CURIOSITY & A LOT OF OPEN TABS.</span><span>© 2026 SHRAVI SHUKLA</span><a href="index.html">HOME ↑</a></footer>
+</body></html>

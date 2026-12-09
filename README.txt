@@ -1,50 +1,24 @@
-# Shravi Shukla - Personal Portfolio Website
+# Shravi Shukla — Portfolio redesign
 
-## Tools Used
-- HTML5 (semantic tags for structure)
-- CSS3 (custom styles in styles.css)
-- Tailwind CSS (for layout, responsiveness, and utilities)
-- Font Awesome (for icons)
-- Media (profile image, audio, video)
+This folder is a static HTML/CSS/JavaScript portfolio for GitHub Pages.
 
-## Features Implemented
-1. **Multi-page Portfolio**
-   - index.html (Home + About + Demo video)
-   - projects.html (Projects overview with table + featured projects)
-   - contact.html (Contact form + contact details)
+## Files
+- `index.html` — homepage and about section
+- `projects.html` — project gallery
+- `contact.html` — contact links
+- `home.css` — shared responsive styling
+- `home.js` — reveal animations, iPod-style navigation and sound toggle
 
-2. **Semantic HTML**
-   - Used <header>, <nav>, <section>, <article>, <aside>, <footer> consistently.
+## Preview locally
+Open `index.html` in a browser. For a local server, run:
+`python -m http.server 5500`
+Then visit `http://localhost:5500`.
 
-3. **Navigation**
-   - Consistent nav bar across all pages with internal links.
-   - External resume link included.
+## Deploy to GitHub Pages
+Upload/commit the contents of this folder to the `portfolio-redesign` branch, keeping the files in the repository root. GitHub Pages should continue to deploy from `portfolio-redesign` / `(root)`.
 
-4. **Contact Form**
-   - Name, email, subject, and message fields.
-   - Required and validation attributes.
-   - Submit and reset buttons.
-
-5. **Tables and Lists**
-   - Projects table in projects.html.
-   - Ordered list (skills) and unordered list (tools) in index.html.
-
-6. **Media Embedding**
-   - Profile image.
-   - Background audio.
-   - Project demo video.
-
-7. **Styling**
-   - Tailwind CSS utilities for layout and responsiveness.
-   - styles.css for theme, buttons, hover effects, and custom look.
-
-8. **Responsiveness**
-   - Fully responsive using Tailwind breakpoints (sm, md, lg).
-   - Looks good on mobile, tablet, and desktop.
-
-9. **Animations & Hover Effects**
-   - Buttons animate on hover.
-   - Profile image hover zoom.
-   - Project cards with hover shadow effect.
-
-## Folder Structure
+## Notes
+- Original images, videos, audio and resume are retained.
+- Sound is off by default and only starts after the visitor clicks the sound control.
+- Project descriptions are based on the existing portfolio pages and resume, plus the Dota 2 project already discussed.
+- No contact form is included because a static GitHub Pages site cannot process form submissions by itself; email and profile links work directly.
