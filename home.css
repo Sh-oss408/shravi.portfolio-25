@@ -275,11 +275,4 @@ html.has-custom-cursor button {
     transition: none;
   }
 }
-/* Hide the default cursor on desktop */
-@media (pointer: fine) {
-  html,
-  body,
-  body * {
-    cursor: none !important;
-  }
-}
+
