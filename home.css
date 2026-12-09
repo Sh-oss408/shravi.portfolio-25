@@ -202,3 +202,76 @@ img,video{max-width:100%;display:block}
 .projector-knob{position:absolute;left:25px;top:28px;width:28px;height:28px;border-radius:50%;background:linear-gradient(145deg,#fff,#aaa);border:1px solid #999}
 .projector-grill{position:absolute;left:68px;top:30px;width:40px;height:38px;border-left:3px dotted #888;border-right:3px dotted #888;opacity:.5}
 @media(max-width:650px){.projector-layout{grid-template-columns:1fr;gap:35px}.projector-copy .projector-hint{margin-top:25px}.projector-visual{padding-left:12px}.projector-machine{width:155px;height:82px;left:0}.projector-lens{width:42px;height:42px;right:14px;top:20px}.projector-knob{width:20px;height:20px;left:20px;top:23px}.projector-grill{left:52px;top:23px;height:30px}}
+
+/* ===== CUSTOM CURSOR ===== */
+
+.cursor-ring,
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .25s ease;
+}
+
+.cursor-ring {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(169, 119, 143, .75);
+  background: rgba(255, 239, 246, .15);
+  backdrop-filter: blur(2px);
+  transition:
+    width .3s ease,
+    height .3s ease,
+    background .3s ease,
+    opacity .25s ease;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: #a9778f;
+}
+
+html.has-custom-cursor .cursor-ring,
+html.has-custom-cursor .cursor-dot {
+  opacity: 1;
+}
+
+html.has-custom-cursor,
+html.has-custom-cursor body,
+html.has-custom-cursor a,
+html.has-custom-cursor button {
+  cursor: none !important;
+}
+
+.cursor-ring.is-hover {
+  width: 65px;
+  height: 65px;
+  background: rgba(231, 190, 211, .2);
+  border-color: #a9778f;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-ring,
+  .cursor-dot {
+    display: none;
+  }
+
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button {
+    cursor: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-ring {
+    transition: none;
+  }
+}
